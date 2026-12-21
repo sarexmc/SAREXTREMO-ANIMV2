@@ -1,0 +1,1 @@
+{"required":true,"package":"com.sarexstudio.anim.mixin","compatibilityLevel":"JAVA_21","client":["PlayerEntityModelMixin","PlayerEntityRendererMixin","SlimSkinMixin","CapeFeatureRendererMixin"],"injectors":{"defaultRequire":1}}

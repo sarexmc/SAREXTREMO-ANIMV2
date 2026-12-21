@@ -1,0 +1,3 @@
+{"schemaVersion":1,"id":"sarexanim","version":"3.8.0","name":"Sarex Animaciones","authors":["Sarex Studio"],
+"environment":"*","mixins":["sarexanim.mixins.json"],
+"depends":{"fabricloader":">=0.16.0","minecraft":"1.21.1","java":">=21"}}

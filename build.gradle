@@ -1,0 +1,9 @@
+plugins { id 'fabric-loom' version '1.7.4' }
+version = '3.8.0'
+group = 'com.sarexstudio'
+dependencies {
+    minecraft 'com.mojang:minecraft:1.21.1'
+    mappings 'net.fabricmc:yarn:1.21.1+build.3:v2'
+    modImplementation 'net.fabricmc:fabric-loader:0.16.9'
+}
+tasks.withType(JavaCompile).configureEach { options.release = 21; options.encoding = 'UTF-8' }
